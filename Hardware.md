@@ -2,4 +2,8 @@
 
 ### Parts Used
 
-### How to build 
+## How to build 
+
+### Resulting Drone
+
+(pics)
