@@ -34,9 +34,8 @@ Nikolai printed two sets of ducts, one in TPU and one in PETG. Quality was suffi
 Soldered Dylan #1 motors to ESC and attached PETG ducts. They seem to have the proper ratio of flexibility to rigidity to sustain crashes. 
 
 ### 11/3 
-Completed construction of Dylan, attached motors, ducts, receiver. 
-Configured Dylan with the controller.
-See hardware section for specifics.
+Completed construction of Dylan, attached motors, ducts, receiver. Configured Dylan with the controller. <br>
+See hardware section for specifics.  
 
 ### 11/6 
 First flight test with Dylan #1
