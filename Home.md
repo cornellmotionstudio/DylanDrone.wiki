@@ -13,3 +13,5 @@ Welcome to the DylanDrone wiki!
 
 ### Authors
 
+Lauren Rogers, Nikolai Nekrutenko
+
