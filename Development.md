@@ -44,8 +44,10 @@ First flight test with Dylan #1
 * Successfully flies, but slightly unstable
 
 ### 11/14
-Started construction on Dylan #2, but motor adapters leave motor wires misaligned with frame arm
+Started construction on Dylan #2, but motor adapters leave motor wires misaligned with frame arm.
 **Solution:** wrapped wires under arm and zip tied to keep them in place (insert image)
+
+Received TPU ducts from RPL, quality is great. 
 
 ### 11/28
 Finished soldering Dylan #2 motors to ESC, attached ESC/FC stack to frame.
