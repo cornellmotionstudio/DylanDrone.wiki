@@ -1,5 +1,7 @@
 ## Design 
 
+![Prototype1_Schematic](https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/e4295ab8-4930-471d-8b24-5e0f4118883b)
+
 ### Required Tools:
 
 - 2.0mm Hex Driver
