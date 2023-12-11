@@ -38,8 +38,23 @@ Completed construction of Dylan, attached motors, ducts, receiver.
 Configured Dylan with the controller.
 See hardware section for specifics.
 
+### 11/6 
+First flight test with Dylan #1
+* Ducts broke after one crash, so they are definitely too brittle. Want to go back to using TPU (contacted RPL to get them reprinted)
+* Successfully flies, but slightly unstable
+
 ### 11/14
-
-Motor adapters leave motor wires misaligned with frame arm
-
+Started construction on Dylan #2, but motor adapters leave motor wires misaligned with frame arm
 **Solution:** wrapped wires under arm and zip tied to keep them in place (insert image)
+
+### 11/28
+Finished soldering Dylan #2 motors to ESC, attached ESC/FC stack to frame.
+
+### 11/29
+Completed construction of Dylan #2
+* Bind flight controller to transmitter
+* Corrected rotation direction of each motor
+* Attached propellers to each motor
+* Secured all components to the frame
+* Tested flight successfully 
+(insert image of completed Dylan #2)
