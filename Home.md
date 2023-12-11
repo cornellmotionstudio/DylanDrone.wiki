@@ -2,6 +2,8 @@ Welcome to the DylanDrone wiki!
 
 ### Overview
 
+**Dylan ELRS Binding Phrase:** Dylan_ELRS
+
 
 ### Contents
 
