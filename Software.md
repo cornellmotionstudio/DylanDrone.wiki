@@ -1,23 +1,27 @@
 ### Hardware Required
+
 - 1x Assembled Dylan
+- 1x RadioMaster Boxer Controller
 - 1x USB-C to USB-A or USB-C to USB-C depending on the needs of your computer
 
 ### Software Required
 
-- The latest version of [EdgeTX Buddy](https://buddy.edgetx.org/), this is just a link
+Please install the latest version of all of the following software:
+
+- [EdgeTX Buddy](https://buddy.edgetx.org/), this is just a link
     - To update the radio to the latest version of EdgeTX, the operating system on our radios
-- The latest version of [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases)
+- [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases)
     - To update the ELRS transmitter and receiver to the latest version of the ELRS protocol
-- The latest version of [Betaflight Configurator](https://github.com/betaflight/betaflight-configurator/releases)
-    - To update the Flight Controller to the latest version of BetaFlight, the firmware running on the flight controller
-- The latest version of [BLHeliSuite32](https://github.com/bitdump/BLHeli/releases/tag/Rev32.10)
+- [Betaflight Configurator](https://github.com/betaflight/betaflight-configurator/releases)
+    - To update the Flight Controller to the latest version of BetaFlight, the firmware running on the flight controller (FC)
+- [BLHeliSuite32](https://github.com/bitdump/BLHeli/releases/tag/Rev32.10)
     - To change motor spin direction if needed
 
-## Updating & Configuration of Dylan and Controller
-
-## Include relevant links to guides such as oscar liang, betaflight, joshua bardwell, and expresslrs wiki which is quite good
+## Updatin'` & Configuratin'
 
 ### Part 1: Updating the Controller Software
+
+I strongly recommend referencing this guide if you have any issues or confusion: https://oscarliang.com/flash-edgetx/#How-to-Update-EdgeTX
 
 Step 1: Open [EdgeTX Buddy](https://buddy.edgetx.org/). Keeping the RadioMaster Boxer turned off, plugged in the USB-C cable into the top port. 
 
@@ -25,7 +29,7 @@ Step 2: Select the latest firmware version and then under the radio model, selec
 
 ### Part 2: Updating the Drone Receiver ELRS
 
-more detailed guide on how to do: https://www.expresslrs.org/software/updating/wifi-updating/
+I strongly recommend referencing this guide if you have any issues or confusion: https://www.expresslrs.org/software/updating/wifi-updating/
 
 Step 1: Open [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases). Select the latest firmware version under the `Releases` drop-down. Next, under the `Target` section, in the `Device category` drop-down select `Happymodel 2.4 GHz`, and in `Device`, select `HappyModel EP1/EP2 2.4GHz RX`. In `Flashing Method`, choose `WIFI`. Configure `Device options` as shown in the image below. Under `Flashing Options`, press the `BUILD` button and the building will commence. 
 
@@ -47,6 +51,8 @@ Step 2: Building the program in ExpressLRS Configurator - attach a screenshot
 
 ### Part 3: Updating the Controller Transmitter ELRS
 
+I strongly recommend referencing this guide if you have any issues or confusion: https://www.expresslrs.org/quick-start/transmitters/rm-internal/
+
 This is very similar to the steps above for the ELRS receiver configuration. 
 
 Step 1: Open [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases). Select the latest firmware version under the `Releases` drop-down. Next, under the `Target` section, in the `Device category` drop-down select `RadioMaster 2.4 GHz`, and in `Device`, select `RadioMaster Boxer Internal 2.4GHz TX`. In `Flashing Method`, choose `WIFI`. Under `Flashing Options`, press the `BUILD` button and the building will commence. 
@@ -65,7 +71,7 @@ Step 6: Enable the WiFi once more with the `Enable WIFI option` and connect to i
 
 ### Part 4: Flight Controller Updating & Configuration
 
-This is a crucial step to ensure that everything is up to date and will work as a combined system. If any of these steps fail, please reference the following guide as a more in-depth resource: https://oscarliang.com/flash-update-betaflight/
+I strongly recommend referencing this guide if you have any issues or confusion: https://oscarliang.com/flash-update-betaflight/
 
 Step 1: Open [Betaflight Configurator](https://github.com/betaflight/betaflight-configurator/releases) and connect the drone's flight controller to your computer with a USB-C cable. The Betaflight Configurator software should automatically detect the connected flight controller.
 
@@ -77,13 +83,24 @@ Step 4: After flashing, you should be able to connect by clicking the `Connect` 
 
 Step 5: Then, enter the menu and select the configuration and select the receiver protocol to CRSF. Then, enter the switches and select them to function well. 
 
-
 ### Pairing Controller and Drone
 
-The transmitter and receiver with the same binding phrase should now automatically connect, indicated by a solid light on the receiver and by "reception bars" on the controller's main screen.
+The transmitter and receiver with the same binding phrase should now automatically connect, indicated by a solid light on the receiver and by "reception bars" on the controller's main screen. When pressing the arm button, the drone propellers should spin.
 
 ## Flight Control
 
+Adjust the rates on the transmitter output.
+
 ## How to Pilot 
 
+**Just send it** 🤙
+
+> With that being said, it is important to be gentle, especially as there are being flown in an indoors enviornment! 
+
 [LiftOff](https://www.liftoff-game.com) & Joshua Bardwell's playlist are very, very good! 
+
+## Further Reading/Resources
+- Joshua Bardwell
+- Oscar Liang
+- ExpressLRS wiki
+- BetaFlight wiki
