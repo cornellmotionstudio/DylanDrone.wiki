@@ -92,19 +92,19 @@ Step 8: Calibrate the accelerometer under [`Setup`](https://betaflight.com/docs/
 
 Step 9: Under [Motors](https://betaflight.com/docs/support/configurator/motors-tab), select the `DSHOT600` protocol, this is the protocol that our ESC uses. Try arming and testing the motors, ensuring that they spin in the same direction as the `QUAD X` motor configuration. If not (most likely), take note of which motors need to be reversed according to the `QUAD X` numbering convention and move onto *Part 5: Motor Direction Configuration*
 
+![Screenshot 2023-12-14 at 17 36 09](https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/92ca2743-89f0-4ad7-9b2f-b3eb2a9e9b0d)
+
 ### Part 5: Motor Direction Configuration
 
 What might happen is that the motors won't spin in the right direction as per the diagram in BetaFlight. All motors should be rotating inwards relative to the frame, so opposite motors should have the same spin direction.
-
-[Insert diagram of spin direction]
 
 Step 1: Being sure to exit Betaflight Configurator, open [BLHeliSuite32](https://github.com/bitdump/BLHeli/releases/tag/Rev32.10). 
 
 Step 2: Reverse the motors according to what was observed from the Betaflight Configurator. Once done, press save and disconnect the drone.
 
-Step 3: Veriy that the motors are not spinning in the right direction by once again doing *Part 4: Step 9*.
+Step 3: Veriy that the motors are spinning in the right direction by once again doing *Part 4: Step 9*. If this does not work, repeat `Steps 1 & 2` again.
 
-## Flight Control
+## How to Fly
 
 Step 1: Securely attach the propellers.
 
@@ -114,9 +114,11 @@ Step 3: Power on the controller, and verify that the drone and it are communicat
 
 Step 4: Putting the toggle switch into either the `Horizon`, `Angle`, or `Acro` (toggle the switch to the up position), depending on which flight mode you would like, as outlined below:
 
-Step 5: Press the `Arm` switch, which is the one on the top left of the controller and gently increase the throttle until the drone is in a hover, then try to move the other sticks to fly it, and then gnetly reduce the throttle and press the `Arm` switch once more to disarm the drone.
+- Acro: Absolute rate input, hardest to initially learn but most precise for serious piloting.
+- Horizon: Most forgiving as drone will not roll over as the horizon stays decently level. Letting go, or centering the sticks returns the drone to level.
+- Level: A bit more aggressive than Horizon.
 
-## How to Pilot 
+Step 5: Press the `Arm` switch, which is the one on the top left of the controller and gently increase the throttle until the drone is in a hover, then try to move the other sticks to fly it, and then gnetly reduce the throttle and press the `Arm` switch once more to disarm the drone.
 
 **Just send it** 🤙
 
