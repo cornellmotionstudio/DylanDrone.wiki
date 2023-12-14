@@ -22,9 +22,9 @@ Please install the latest version of all of the following software:
 
 ### Part 1: Updating the Controller Software
 
-I strongly recommend referencing this guide if you have any issues or confusion: https://oscarliang.com/flash-edgetx/#How-to-Update-EdgeTX
+I strongly recommend referencing this guide: https://oscarliang.com/flash-edgetx/#How-to-Update-EdgeTX
 
-Step 1: Open [EdgeTX Buddy](https://buddy.edgetx.org/). Keeping the RadioMaster Boxer turned off, plugged in the USB-C cable into the top port. 
+Step 1: Open [EdgeTX Buddy](https://buddy.edgetx.org/). Keeping the RadioMaster Boxer turned off, plug in the USB-C cable into the top port. 
 
 Step 2: Select the latest firmware version and then under the radio model, select `RadioMaster Boxer`. Press the `Flash via USB` button to start the updating process. 
 
@@ -32,7 +32,7 @@ Step 3: After the process is complete, unplug the radio from the computer.
 
 ### Part 2: Updating the Drone Receiver ELRS
 
-I strongly recommend referencing this guide if you have any issues or confusion: https://www.expresslrs.org/software/updating/wifi-updating/
+I strongly recommend referencing this guide: https://www.expresslrs.org/software/updating/wifi-updating/
 
 Step 1: Open [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases). Select the latest firmware version under the `Releases` drop-down. Next, under the `Target` section, in the `Device category` drop-down select `Happymodel 2.4 GHz`, and in `Device`, select `HappyModel EP1/EP2 2.4GHz RX`. In `Flashing Method`, choose `WIFI`. Configure `Device options` as shown in the image below. Under `Flashing Options`, press the `BUILD` button and the building will commence. 
 
@@ -52,9 +52,9 @@ Step 5: Unplug the battery and then plug it back in, waiting another minute to c
 
 ### Part 3: Updating the Controller Transmitter ELRS
 
-I strongly recommend referencing this guide if you have any issues or confusion: https://www.expresslrs.org/quick-start/transmitters/rm-internal/
+I strongly recommend referencing this guide: https://www.expresslrs.org/quick-start/transmitters/rm-internal/
 
-This is very similar to the steps above for the ELRS receiver configuration. 
+This is similar to the steps above for the ELRS receiver configuration. 
 
 Step 1: Open [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases). Select the latest firmware version under the `Releases` drop-down. Next, under the `Target` section, in the `Device category` drop-down select `RadioMaster 2.4 GHz`, and in `Device`, select `RadioMaster Boxer Internal 2.4GHz TX`. In `Flashing Method`, choose `WIFI`. Under `Flashing Options`, press the `BUILD` button and the building will commence. 
 
@@ -72,7 +72,7 @@ Step 6: Enable the WiFi once more with the `Enable WIFI option` and connect to i
 
 ### Part 4: Flight Controller Updating & Configuration
 
-I strongly recommend referencing this guide if you have any issues or confusion: https://oscarliang.com/flash-update-betaflight/
+I strongly recommend referencing this guide: https://oscarliang.com/flash-update-betaflight/
 
 Step 1: Open [Betaflight Configurator](https://github.com/betaflight/betaflight-configurator/releases) and connect the drone's flight controller to your computer with a USB-C cable. The Betaflight Configurator software should automatically detect the connected flight controller.
 
@@ -92,9 +92,9 @@ Step 8: Calibrate the accelerometer under [`Setup`](https://betaflight.com/docs/
 
 Step 9: Under [Motors](https://betaflight.com/docs/support/configurator/motors-tab), select the `DSHOT600` protocol, this is the protocol that our ESC uses. Try arming and testing the motors, ensuring that they spin in the same direction as the `QUAD X` motor configuration. If not (most likely), take note of which motors need to be reversed according to the `QUAD X` numbering convention and move onto *Part 5: Motor Direction Configuration*
 
-![Screenshot 2023-12-14 at 17 36 09](https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/92ca2743-89f0-4ad7-9b2f-b3eb2a9e9b0d)
-
 ### Part 5: Motor Direction Configuration
+
+I strongly recommend referencing this guide: https://oscarliang.com/change-motor-spin-direction-quadcopter/
 
 What might happen is that the motors won't spin in the right direction as per the diagram in BetaFlight. All motors should be rotating inwards relative to the frame, so opposite motors should have the same spin direction.
 
@@ -112,7 +112,7 @@ Step 2: Ensure that the battery is still relatively charged, securely mount it a
 
 Step 3: Power on the controller, and verify that the drone and it are communicating.
 
-Step 4: Putting the toggle switch into either the `Horizon`, `Angle`, or `Acro` (toggle the switch to the up position), depending on which flight mode you would like, as outlined below:
+Step 4: Put the toggle switch into either the `Horizon`, `Angle`, or `Acro` (toggle the switch to the up position), depending on which flight mode you would like, as outlined below:
 
 - Acro: Absolute rate input, hardest to initially learn but most precise for serious piloting.
 - Horizon: Most forgiving as drone will not roll over as the horizon stays decently level. Letting go, or centering the sticks returns the drone to level.
