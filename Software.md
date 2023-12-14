@@ -87,6 +87,14 @@ Step 5: Then, enter the menu and select the configuration and select the receive
 
 The transmitter and receiver with the same binding phrase should now automatically connect, indicated by a solid light on the receiver and by "reception bars" on the controller's main screen. When pressing the arm button, the drone propellers should spin.
 
+### Part 5: Motor Spin Direction Configuration
+
+What might happen is that the motors won't spin in the right direction as per the diagram in BetaFlight. All motors should be rotating inwards relative to the frame, so opposite motors should have the same spin direction.
+
+[Insert diagram of spin directiomn]
+
+Follow this guide to set this up: 
+
 ## Flight Control
 
 Adjust the rates on the transmitter output.
@@ -95,12 +103,12 @@ Adjust the rates on the transmitter output.
 
 **Just send it** 🤙
 
-> With that being said, it is important to be gentle, especially as there are being flown in an indoors enviornment! 
+> With that being said, it is important to be gentle, especially as these are being flown in an indoors enviornment! 
 
 [LiftOff](https://www.liftoff-game.com) & Joshua Bardwell's playlist are very, very good! 
 
 ## Further Reading/Resources
-- Joshua Bardwell
-- Oscar Liang
-- ExpressLRS wiki
-- BetaFlight wiki
+- [Joshua Bardwell](https://www.youtube.com/@JoshuaBardwell)
+- [Oscar Liang](https://oscarliang.com)
+- [ExpressLRS](https://github.com/ExpressLRS)
+- [BetaFlight](https://github.com/betaflight)
