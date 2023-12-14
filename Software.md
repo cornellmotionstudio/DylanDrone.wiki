@@ -39,9 +39,41 @@ Step 3: After the flashing is complete, when prompted, select the
 
 ### Part 3: Updating the Drone Receiver ELRS
 
-Step 1: Plug in the battery to the drone, and wait for the lights on the receiver to start blinking rapidly. This should occur after approximately one minute, meaning the receiver is now in WiFi mode. With your computer, connect to the receiver's wifi network called `ExpressLRS RX` with network password `expresslrs`. 
+more detailed guide on how to do: https://www.expresslrs.org/software/updating/wifi-updating/
+
+Step 1: Open [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases). Select the latest firmware version under the `Releases` drop-down. Next, under the `Target` section, in the `Device category` drop-down select `Happymodel 2.4 GHz`, and in `Device`, select `HappyModel EP1/EP2 2.4GHz RX`. In `Flashing Method`, choose `WIFI`. Configure `Device options` as shown in the image below. Under `Flashing Options`, press the `BUILD` button and the building will commence. 
+
+<img width="1359" alt="Screenshot 2023-12-14 at 11 47 06" src="https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/b301cbb2-5b1e-4ce8-81eb-0f3a9e4e7bd1">
+
+<img width="1111" alt="Screenshot 2023-12-14 at 11 51 00" src="https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/b7a6751e-601d-42e7-adef-7980ead5bbba">
+
+<img width="1138" alt="Screenshot 2023-12-14 at 11 52 10" src="https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/5c64923c-d7c9-4743-b77b-54492822775a">
+
+Step 2: After the build is complete, a finder or file explorer window will pop-up with the resulting firmware.bin file. Keep this tab open.
+
+Step 3: Plug in the battery to the drone, and wait for the lights on the receiver to start blinking rapidly. This should occur after approximately one minute, meaning the receiver is now in WiFi mode. With your computer, connect to the receiver's wifi network called `ExpressLRS RX` with network password `expresslrs`.
+
+Step 4: Once the connection is successful, a webpage will popup. Select the `update` menu and drag the file into the firmware file attach box. Then, press the `Begin Flashing` button. The receiver will disconnect before the update status reaches 100%, this is normal. 
+
+Step 5: Unplug the battery and then plug it back in, waiting another minute to connect to the receiver once more. Once connected, verify that the firmware version matches the one that was just flashed on it. If not, repeat Steps 1-4. Under `Binding Phrase`, type in the binding phrase you would like to use. In our case, we used `Dylan1` for Dylan 1 and `Dylan2` for Dylan 2. Press the `Save Changes` button and the receiver will reboot. You can now disconnect power, and the receiver updating and configuration is now complete. 
+
+Step 2: Building the program in ExpressLRS Configurator - attach a screenshot
+
+Step 3: Configuring the connection phrase
+
+
 
 ### Part 4: Updating the Controller Transmitter ELRS
+
+This is very similar to the steps above for the ELRS receiver configuration. 
+
+Under the ELRS LUA script, press WiFi on. 
+
+After flashing, go back to the LUA script and verify that the version now matches the new version. 
+
+<img width="1373" alt="Screenshot 2023-12-14 at 12 06 41" src="https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/4a424e04-78b0-4ba0-b6e0-183b36dd6775">
+
+**Model Match ON**
 
 ### Pairing Controller and Drone
 
