@@ -47,9 +47,9 @@ Step 1: Open [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-
 
 <img width="1111" alt="Screenshot 2023-12-14 at 11 51 00" src="https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/b7a6751e-601d-42e7-adef-7980ead5bbba">
 
-<img width="1138" alt="Screenshot 2023-12-14 at 11 52 10" src="https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/5c64923c-d7c9-4743-b77b-54492822775a">
-
 Step 2: After the build is complete, a finder or file explorer window will pop-up with the resulting firmware.bin file. Keep this tab open.
+
+<img width="1138" alt="Screenshot 2023-12-14 at 11 52 10" src="https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/5c64923c-d7c9-4743-b77b-54492822775a">
 
 Step 3: Plug in the battery to the drone, and wait for the lights on the receiver to start blinking rapidly. This should occur after approximately one minute, meaning the receiver is now in WiFi mode. With your computer, connect to the receiver's wifi network called `ExpressLRS RX` with network password `expresslrs`.
 
@@ -63,7 +63,9 @@ Step 2: Building the program in ExpressLRS Configurator - attach a screenshot
 
 This is very similar to the steps above for the ELRS receiver configuration. 
 
-Step 1: Open [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases). Select the latest firmware version under the `Releases` drop-down. Next, under the `Target` section, in the `Device category` drop-down select `RadioMaster 2.4 GHz`, and in `Device`, select `RadioMaster Boxer Internal 2.4GHz TX`. In `Flashing Method`, choose `WIFI`. Configure `Device options` as shown in the image below. Under `Flashing Options`, press the `BUILD` button and the building will commence. 
+Step 1: Open [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases). Select the latest firmware version under the `Releases` drop-down. Next, under the `Target` section, in the `Device category` drop-down select `RadioMaster 2.4 GHz`, and in `Device`, select `RadioMaster Boxer Internal 2.4GHz TX`. In `Flashing Method`, choose `WIFI`. Under `Flashing Options`, press the `BUILD` button and the building will commence. 
+
+<img width="1373" alt="Screenshot 2023-12-14 at 12 06 41" src="https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/4a424e04-78b0-4ba0-b6e0-183b36dd6775">
 
 Step 2: After the build is complete, a finder or file explorer window will pop-up with the resulting firmware.bin file. Keep this tab open.
 
@@ -74,8 +76,6 @@ Step 4: Once the connection is successful, a webpage will popup. Select the `upd
 Step 5: Enter the `ExpressLRS Lua` menu again, and verify that the firmware version matches the one that you built. If not, repeat Steps 1-4. 
 
 Step 6: Enable the WiFi once more with the `Enable WIFI option` and connect to it. Under `Binding Phrase` on the web page, type in the binding phrase you would like to use. In our case, we used `Dylan1` for Dylan 1 and `Dylan2` for Dylan 2. **It is important that the transmitter and receiver's binding phrases match**. Press the `Save Changes` button and the receiver will reboot. While still in the `ExpressLRS Lua` menu, toggle the `Model Match` option to `ON`.
-
-<img width="1373" alt="Screenshot 2023-12-14 at 12 06 41" src="https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/4a424e04-78b0-4ba0-b6e0-183b36dd6775">
 
 ### Pairing Controller and Drone
 
