@@ -17,27 +17,13 @@
 
 ## Include relevant links to guides such as oscar liang, betaflight, joshua bardwell, and expresslrs wiki which is quite good
 
-### Part 1: Flight Controller Updated & Configuration
-
-This is a crucial step to ensure that everything is up to date and will work as a combined system. If any of these steps fail, please reference the following guide as a more in-depth resource: https://oscarliang.com/flash-update-betaflight/
-
-Step 1: Open [Betaflight Configurator](https://github.com/betaflight/betaflight-configurator/releases) and connect the drone's flight controller to your computer with a USB-C cable. The Betaflight Configurator software should automatically detect the connected flight controller.
-
-Step 2: In the Betaflight Configurator, navigate to the `Firmware Flasher` tab on the left. Press the `Auto-Detect` button and this should automatically select the correct board for your FC. 
-
-Step 3: Next, select the latest firmware version, and click `Load Firmware [Online]` to download the firmware. Then, click `Flash Firmware` to begin the update, ensuring not to disconnect the USB cable during this process or you could brick the Flight Controller (FC). It should only take a minute or two.
-
-Step 4: After flashing, you should be able to connect by clicking the `Connect` button at the top right corner. When connecting for the first time after flashing, Betaflight will prompt you to apply custom defaults. Always select `Yes`. These defaults configure critical settings like gyro connection and motor pins specific to your Flight Controller.
-
-Step 5: Then, enter the menu and select the configuration and select the receiver protocol to CRSF. Then, enter the switches and select them to function well. 
-
-### Part 2: Updating the Controller Software
+### Part 1: Updating the Controller Software
 
 Step 1: Open [EdgeTX Buddy](https://buddy.edgetx.org/). Keeping the RadioMaster Boxer turned off, plugged in the USB-C cable into the top port. 
 
 Step 2: Select the latest firmware version and then under the radio model, select `RadioMaster Boxer`. Press the `Flash via USB` button to start the updating process. 
 
-### Part 3: Updating the Drone Receiver ELRS
+### Part 2: Updating the Drone Receiver ELRS
 
 more detailed guide on how to do: https://www.expresslrs.org/software/updating/wifi-updating/
 
@@ -59,7 +45,7 @@ Step 5: Unplug the battery and then plug it back in, waiting another minute to c
 
 Step 2: Building the program in ExpressLRS Configurator - attach a screenshot
 
-### Part 4: Updating the Controller Transmitter ELRS
+### Part 3: Updating the Controller Transmitter ELRS
 
 This is very similar to the steps above for the ELRS receiver configuration. 
 
@@ -76,6 +62,21 @@ Step 4: Once the connection is successful, a webpage will popup. Select the `upd
 Step 5: Enter the `ExpressLRS Lua` menu again, and verify that the firmware version matches the one that you built. If not, repeat Steps 1-4. 
 
 Step 6: Enable the WiFi once more with the `Enable WIFI option` and connect to it. Under `Binding Phrase` on the web page, type in the binding phrase you would like to use. In our case, we used `Dylan1` for Dylan 1 and `Dylan2` for Dylan 2. **It is important that the transmitter and receiver's binding phrases match**. Press the `Save Changes` button and the receiver will reboot. While still in the `ExpressLRS Lua` menu, toggle the `Model Match` option to `ON`.
+
+### Part 4: Flight Controller Updating & Configuration
+
+This is a crucial step to ensure that everything is up to date and will work as a combined system. If any of these steps fail, please reference the following guide as a more in-depth resource: https://oscarliang.com/flash-update-betaflight/
+
+Step 1: Open [Betaflight Configurator](https://github.com/betaflight/betaflight-configurator/releases) and connect the drone's flight controller to your computer with a USB-C cable. The Betaflight Configurator software should automatically detect the connected flight controller.
+
+Step 2: In the Betaflight Configurator, navigate to the `Firmware Flasher` tab on the left. Press the `Auto-Detect` button and this should automatically select the correct board for your FC. 
+
+Step 3: Next, select the latest firmware version, and click `Load Firmware [Online]` to download the firmware. Then, click `Flash Firmware` to begin the update, ensuring not to disconnect the USB cable during this process or you could brick the Flight Controller (FC). It should only take a minute or two.
+
+Step 4: After flashing, you should be able to connect by clicking the `Connect` button at the top right corner. When connecting for the first time after flashing, Betaflight will prompt you to apply custom defaults. Always select `Yes`. These defaults configure critical settings like gyro connection and motor pins specific to your Flight Controller.
+
+Step 5: Then, enter the menu and select the configuration and select the receiver protocol to CRSF. Then, enter the switches and select them to function well. 
+
 
 ### Pairing Controller and Drone
 
