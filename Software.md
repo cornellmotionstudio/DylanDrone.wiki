@@ -105,7 +105,7 @@ Adjust the rates on the transmitter output.
 
 > With that being said, it is important to be gentle, especially as these are being flown in an indoors enviornment! 
 
-[LiftOff](https://www.liftoff-game.com) & Joshua Bardwell's playlist are very, very good! 
+[LiftOff](https://www.liftoff-game.com) & [Joshua Bardwell's learning how to fly playlist](https://www.youtube.com/watch?v=SpuXqNakP2A&list=PLwoDb7WF6c8lCKhQOTy-Vb9LfW0VAIrTP&index=1&t=0s) are very, very good! 
 
 ## Further Reading/Resources
 - [Joshua Bardwell](https://www.youtube.com/@JoshuaBardwell)
