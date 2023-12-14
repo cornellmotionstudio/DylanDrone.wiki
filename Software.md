@@ -21,11 +21,11 @@ This is a crucial step to ensure that everything is up to date and will work as 
 
 Step 1: Open [Betaflight Configurator](https://github.com/betaflight/betaflight-configurator/releases) and connect the drone's flight controller to your computer with a USB-C cable. The Betaflight Configurator software should automatically detect the connected flight controller.
 
-Step 2: In the Betaflight Configurator, navigate to the “Firmware Flasher” tab on the left. Press the Auto-Detect button and this should automatically select the correct board for your FC. 
+Step 2: In the Betaflight Configurator, navigate to the `Firmware Flasher` tab on the left. Press the `Auto-Detect` button and this should automatically select the correct board for your FC. 
 
-Step 3: Next, select the latest firmware version, and click “Load Firmware [Online]” to download the firmware. Then, click “Flash Firmware” to begin the update, ensuring not to disconnect the USB cable during this process or you could brick the Flight Controller (FC). It should only take a minute or two.
+Step 3: Next, select the latest firmware version, and click `Load Firmware [Online]` to download the firmware. Then, click `Flash Firmware` to begin the update, ensuring not to disconnect the USB cable during this process or you could brick the Flight Controller (FC). It should only take a minute or two.
 
-Step 4: After flashing, you should be able to connect by clicking the “Connect” button at the top right corner. When connecting for the first time after flashing, Betaflight will prompt you to apply custom defaults. Always select ‘Yes’. These defaults configure critical settings like gyro connection and motor pins specific to your Flight Controller.
+Step 4: After flashing, you should be able to connect by clicking the `Connect` button at the top right corner. When connecting for the first time after flashing, Betaflight will prompt you to apply custom defaults. Always select `Yes`. These defaults configure critical settings like gyro connection and motor pins specific to your Flight Controller.
 
 Step 5: Then, enter the menu and select the configuration and select the receiver protocol to CRSF. Then, enter the switches and select them to function well. 
 
@@ -33,11 +33,15 @@ Step 5: Then, enter the menu and select the configuration and select the receive
 
 Step 1: Open [EdgeTX Buddy](https://buddy.edgetx.org/). Keeping the RadioMaster Boxer turned off, plugged in the USB-C cable into the top port. 
 
+Step 2: Select the latest firmware version and then under the radio model, select `RadioMaster Boxer`. Press the `Flash via USB` button to start the updating process. 
+
+Step 3: After the flashing is complete, when prompted, select the 
+
 ### Part 3: Updating the Drone Receiver ELRS
 
+Step 1: Plug in the battery to the drone, and wait for the lights on the receiver to start blinking rapidly. This should occur after approximately one minute, meaning the receiver is now in WiFi mode. With your computer, connect to the receiver's wifi network called `ExpressLRS RX` with network password `expresslrs`. 
+
 ### Part 4: Updating the Controller Transmitter ELRS
-
-
 
 ### Pairing Controller and Drone
 
