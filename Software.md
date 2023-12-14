@@ -18,7 +18,7 @@ Please install the latest version of all of the following software:
 - [BLHeliSuite32](https://github.com/bitdump/BLHeli/releases/tag/Rev32.10)
     - To change motor spin direction
 
-## Updatin'` & Configuratin'
+## Updatin' & Configuratin'
 
 ### Part 1: Updating the Controller Software
 
