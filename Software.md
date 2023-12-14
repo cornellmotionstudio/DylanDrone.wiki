@@ -62,7 +62,7 @@ Step 1: Open [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-
 
 Step 2: After the build is complete, a finder or file explorer window will pop-up with the resulting firmware.bin file. Keep this tab open.
 
-Step 3: Turn on the controller by holding down the power button for a few seconds. Then, press the `SYS` button and select the first item in the menu by pressing on the scroll wheel. It should contain something along the lines of `ExpressLRS Lua`. Once in the menu, scroll down to the `Enable WIFI option`. With your computer, connect to the transmitters's wifi network called `ExpressLRS TX` using network password `expresslrs`.
+Step 3: Turn on the controller by holding down the power button for a few seconds. Then, press the `SYS` button on the controller and select the first item in the menu by pressing on the scroll wheel. It should contain something along the lines of `ExpressLRS Lua`. Once in the menu, scroll down to the `Enable WIFI option`. With your computer, connect to the transmitters's wifi network called `ExpressLRS TX` using network password `expresslrs`.
 
 Step 4: Once the connection is successful, a webpage will popup. Select the `update` menu and drag the file into the firmware file attach box. Then, press the `Begin Flashing` button. The WiFi will disconnect before the update status reaches 100%, and this is absolutely normal. 
 
@@ -106,6 +106,12 @@ Step 3: Veriy that the motors are spinning in the right direction by once again 
 
 ## How to Fly
 
+**Just send it** 🤙
+
+> With that being said, it is important to be gentle, especially as these are being flown in an indoors enviornment! 
+
+I recommend trying [LiftOff](https://www.liftoff-game.com), a drone simulator game. Also, [Joshua Bardwell's learning how to fly playlist](https://www.youtube.com/watch?v=SpuXqNakP2A&list=PLwoDb7WF6c8lCKhQOTy-Vb9LfW0VAIrTP&index=1&t=0s) is very good.
+
 Step 1: Securely attach the propellers.
 
 Step 2: Ensure that the battery is still relatively charged, securely mount it and plug it into the drone.
@@ -120,13 +126,9 @@ Step 4: Put the toggle switch into either the `Horizon`, `Angle`, or `Acro` (tog
 
 Step 5: Press the `Arm` switch, which is the one on the top left of the controller and gently increase the throttle until the drone is in a hover, then try to move the other sticks to fly it, and then gnetly reduce the throttle and press the `Arm` switch once more to disarm the drone.
 
-**Just send it** 🤙
+Step 6: After landing the drone, ensure that the battery is charged or discharged to an appropriate voltage using the `Storage` mode on the charger.
 
-> With that being said, it is important to be gentle, especially as these are being flown in an indoors enviornment! 
-
-I recommend trying [LiftOff](https://www.liftoff-game.com), a drone simulator game. Also, [Joshua Bardwell's learning how to fly playlist](https://www.youtube.com/watch?v=SpuXqNakP2A&list=PLwoDb7WF6c8lCKhQOTy-Vb9LfW0VAIrTP&index=1&t=0s) is very good.
-
-## Further Reading/Resources
+## Further Reading & Resources
 - [Joshua Bardwell](https://www.youtube.com/@JoshuaBardwell)
 - [Oscar Liang](https://oscarliang.com)
 - [ExpressLRS](https://github.com/ExpressLRS)
