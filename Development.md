@@ -10,11 +10,11 @@ Development of CAD model with all components:
 * Propellers (Note: arbitrary propeller model included, see Parts List for exact propellers in final prototype) 
 * Battery
 
-![Dylan_assembled](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/4f5e1c1e-4016-4e1a-bbc3-2fbbc7f5fc94)
+![Dylan_assembled](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/4f5e1c1e-4016-4e1a-bbc3-2fbbc7f5fc94) <br>
 _CAD of fully assembled quadcopter_
+<br>
 
-
-![Dylan_exploded](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/4b8df457-65c8-4da0-a401-6b2db000c422)
+![Dylan_exploded](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/4b8df457-65c8-4da0-a401-6b2db000c422) <br>
 _Exploded view of quadcopter construction_
 
 
