@@ -1,3 +1,4 @@
+
 ## Dylan Development 
 
 ### 10/11 - 10/22
@@ -31,7 +32,7 @@ Decided to try printing temporary ducts in the Maker Space to accelerate develop
 Discovered that the ordered motors do not fit the mounting size of Dylan's frame. The ordered motors had a mounting size of 16mm x 16mm while the frame has 12mm x 12mm
 --> 3D printed motor adapters to transition between the two sizes. 
 
-![Motor_adapters](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/d1c4ab7d-cc75-42a4-81d1-31a53df0e7e8)
+![IMG_4034](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/bdbd98cd-ca14-40eb-9731-92e0e8aad88d)
 <br>
 _Motor adapters_
 
