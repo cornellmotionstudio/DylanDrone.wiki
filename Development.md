@@ -32,8 +32,10 @@ Decided to try printing temporary ducts in the Maker Space to accelerate develop
 Discovered that the ordered motors do not fit the mounting size of Dylan's frame. The ordered motors had a mounting size of 16mm x 16mm while the frame has 12mm x 12mm
 --> 3D printed motor adapters to transition between the two sizes. 
 
-![IMG_4034](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/bdbd98cd-ca14-40eb-9731-92e0e8aad88d)
+
+<img src="https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/e0f5ce10-e7a4-4a59-b7b0-c2ad2e1b181d" width=700>
 <br>
+
 _Motor adapters_
 
 ### 10/27
@@ -60,8 +62,9 @@ Received TPU ducts from RPL, quality is great.
 Started construction on Dylan #2, but motor adapters leave motor wires misaligned with frame arm.
 **Solution:** wrapped wires under arm and zip tied to keep them in place 
 
-![Zipties](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/09373699-2793-4976-bc07-7e5168cd67ba)
+<img src="https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/9b576060-22e8-4cb2-9b62-e32de1c69f7f" width=700>
 <br>
+
 _Wires ziptied to the frame arm_
 
 ### 11/28
@@ -75,6 +78,6 @@ Completed construction of Dylan #2
 * Secured all components to the frame
 * Tested flight successfully 
 
-![Dylan_2](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/ecdbeac6-0c0a-4ab6-a729-e7f9c5500761)
+<img src="https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/d90dc3c8-6423-4945-a2ca-4391f85fd114" width=700">
 <br>
 _Completed Dylan 2_
