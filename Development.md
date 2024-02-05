@@ -12,6 +12,8 @@ Development of CAD model with all components:
 
 ![Dylan_assembled](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/4f5e1c1e-4016-4e1a-bbc3-2fbbc7f5fc94)
 _CAD of fully assembled quadcopter_
+
+
 ![Dylan_exploded](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/4b8df457-65c8-4da0-a401-6b2db000c422)
 _Exploded view of quadcopter construction_
 
