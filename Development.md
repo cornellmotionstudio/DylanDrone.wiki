@@ -78,6 +78,6 @@ Completed construction of Dylan #2
 * Secured all components to the frame
 * Tested flight successfully 
 
-<img src="https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/d90dc3c8-6423-4945-a2ca-4391f85fd114" width=700">
+<img src="https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/d90dc3c8-6423-4945-a2ca-4391f85fd114" width=700>
 <br>
 _Completed Dylan 2_
