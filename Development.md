@@ -10,7 +10,11 @@ Development of CAD model with all components:
 * Propellers (Note: arbitrary propeller model included, see Parts List for exact propellers in final prototype) 
 * Battery
 
-(insert completed CAD image, exploded and assembled)
+![Dylan_assembled](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/4f5e1c1e-4016-4e1a-bbc3-2fbbc7f5fc94)
+_CAD of fully assembled quadcopter_
+![Dylan_exploded](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/4b8df457-65c8-4da0-a401-6b2db000c422)
+_Exploded view of quadcopter construction_
+
 
 ### 10/22
 Ducts printed through RPL received - printed in TPU but quality was subpar, lots of extra material. Evaluated options to get them printed:
@@ -22,7 +26,9 @@ Decided to try printing temporary ducts in the Maker Space to accelerate develop
 ### 10/23
 Discovered that the ordered motors do not fit the mounting size of Dylan's frame. The ordered motors had a mounting size of 16mm x 16mm while the frame has 12mm x 12mm
 --> 3D printed motor adapters to transition between the two sizes. 
-(insert image of adapters)
+
+![Motor_adapters](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/d1c4ab7d-cc75-42a4-81d1-31a53df0e7e8)
+_Motor adapters_
 
 ### 10/27
 Received enough parts to develop a second construction of Dylan - herein dubbed Dylan #2. 
@@ -43,10 +49,13 @@ First flight test with Dylan #1
 * Successfully flies, but slightly unstable
 
 ### 11/14
-Started construction on Dylan #2, but motor adapters leave motor wires misaligned with frame arm.
-**Solution:** wrapped wires under arm and zip tied to keep them in place (insert image)
-
 Received TPU ducts from RPL, quality is great. 
+
+Started construction on Dylan #2, but motor adapters leave motor wires misaligned with frame arm.
+**Solution:** wrapped wires under arm and zip tied to keep them in place 
+
+![Zipties](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/09373699-2793-4976-bc07-7e5168cd67ba)
+_Wires ziptied to the frame arm_
 
 ### 11/28
 Finished soldering Dylan #2 motors to ESC, attached ESC/FC stack to frame.
@@ -58,4 +67,6 @@ Completed construction of Dylan #2
 * Attached propellers to each motor
 * Secured all components to the frame
 * Tested flight successfully 
-(insert image of completed Dylan #2)
+
+![Dylan_2](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/ecdbeac6-0c0a-4ab6-a729-e7f9c5500761)
+_Completed Dylan 2_
