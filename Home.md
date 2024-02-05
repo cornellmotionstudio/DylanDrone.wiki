@@ -7,7 +7,7 @@ Welcome to the DylanDrone wiki!
 
 ### Contents
 
-* [Hardware](https://github.com/MotionStudioCornell/DylanDrone/wiki/Hardware) : Description of how to build the drone and all a list of parts
+* [Hardware](https://github.com/MotionStudioCornell/DylanDrone/wiki/Hardware) : Description of how to build the drone and a list of all parts
 
 * [Software](https://github.com/MotionStudioCornell/DylanDrone/wiki/Software) : Description of needed software and how to install
 
