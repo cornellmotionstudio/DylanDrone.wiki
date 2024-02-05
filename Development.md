@@ -32,6 +32,7 @@ Discovered that the ordered motors do not fit the mounting size of Dylan's frame
 --> 3D printed motor adapters to transition between the two sizes. 
 
 ![Motor_adapters](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/d1c4ab7d-cc75-42a4-81d1-31a53df0e7e8)
+<br>
 _Motor adapters_
 
 ### 10/27
@@ -59,6 +60,7 @@ Started construction on Dylan #2, but motor adapters leave motor wires misaligne
 **Solution:** wrapped wires under arm and zip tied to keep them in place 
 
 ![Zipties](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/09373699-2793-4976-bc07-7e5168cd67ba)
+<br>
 _Wires ziptied to the frame arm_
 
 ### 11/28
@@ -73,4 +75,5 @@ Completed construction of Dylan #2
 * Tested flight successfully 
 
 ![Dylan_2](https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/ecdbeac6-0c0a-4ab6-a729-e7f9c5500761)
+<br>
 _Completed Dylan 2_
