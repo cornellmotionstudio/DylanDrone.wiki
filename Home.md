@@ -2,8 +2,9 @@ Welcome to the DylanDrone wiki!
 
 ### Overview
 
-**Dylan ELRS Binding Phrase:** `Dylan_ELRS`
+Here is the wiki for all things Dylan. With this wiki, you should be able to purchase the necessary hardware, assemble the drone and configure everything with the latest software while gaining a fundamental understanding of how this drone works. Last but not least, you will be able to fly the drone! 
 
+Here is what your drone will look like:
 
 ### Contents
 
@@ -12,6 +13,8 @@ Welcome to the DylanDrone wiki!
 * [Software](https://github.com/MotionStudioCornell/DylanDrone/wiki/Software) : Description of needed software to allow the drone to fly and how to install it on a computer
 
 * [Development](https://github.com/MotionStudioCornell/DylanDrone/wiki/Development) : Log of updates to the development Dylan, with dated entries for each update
+
+> **Dylan ELRS Binding Phrase:** `Dylan_ELRS`
 
 ### Authors
 
