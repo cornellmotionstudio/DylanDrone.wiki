@@ -14,9 +14,11 @@ Here is what your drone will look like:
 
 * [Development](https://github.com/MotionStudioCornell/DylanDrone/wiki/Development) : Log of updates to the development Dylan, with dated entries for each update
 
-> **Dylan ELRS Binding Phrase:** `Dylan_ELRS`
-
 ### Authors
 
 Lauren Rogers, Nikolai Nekrutenko
+
+### Misc Notes
+
+> **Dylan ELRS Binding Phrase:** `Dylan_ELRS`
 
