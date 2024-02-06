@@ -22,5 +22,4 @@
 ## How to build 
 
 ### Resulting Drone
-
 ![PXL_20231105_181637551](https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/b4e9a8a2-1a06-4f0c-b6be-0667d468db96)
