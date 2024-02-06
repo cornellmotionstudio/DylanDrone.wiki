@@ -6,6 +6,8 @@ Here is the wiki for all things Dylan. With this wiki, you should be able to pur
 
 Here is what your drone will look like:
 
+![PXL_20231105_181637551](https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/b4e9a8a2-1a06-4f0c-b6be-0667d468db96)
+
 ### Contents
 
 * [Hardware](https://github.com/MotionStudioCornell/DylanDrone/wiki/Hardware) : Description of how to build the drone and a list of all parts
