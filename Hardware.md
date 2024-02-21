@@ -10,12 +10,12 @@
 
 ### Parts Used:
 
-- 4x Motors
-- 1x Battery
+- 4x Motors: T-motor Brushless F2203.5 KV3550
+- 1x Battery: 4S
 - 1x Receiver
 - 1x Controller
-- 4x Propellers
-- 1x Frame: Shendrones Squirt V2
+- 4x Propellers: Any 3" propellers
+- 1x Frame: Shendrones Squirt V2 Analog
 - 1x Electronic Speed Controller (ESC)
 - 1x Flight Controller (FC)
 
@@ -23,7 +23,7 @@
 
 1. Assemble frame
 - Attach all four standoffs to bottom plate with screws provided in frame kit
-- Do not attach top plate until Step X
+- Do not attach top plate until Step 10
 
 2. Mount motors to adapters (If needed - skip to step 3 if motor mounting dimension matches frame)
 - Place M3 screws (confirm) through the smaller diameter holes, ensuring that the screw head rests inside the indentation (pictured below)
