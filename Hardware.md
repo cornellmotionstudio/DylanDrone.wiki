@@ -5,6 +5,7 @@
 ### Required Tools:
 
 - 2.0mm Hex Driver
+- 1.5mm Hex Driver
 - Soldering Iron
 - ~26 AWG size wire
 
