@@ -2,7 +2,7 @@ Welcome to the DylanDrone wiki!
 
 ### Overview
 
-Here is the wiki for all things Dylan. With this wiki, you should be able to purchase the necessary hardware, assemble the drone and configure everything with the latest software while gaining a fundamental understanding of how this drone works. Last but not least, you will be able to fly the drone! 
+Here is the wiki for all things Dylan. You will be able to purchase the necessary hardware, assemble the drone and configure everything with the latest software while gaining a fundamental understanding of how this drone works from this wiki. Last but not least, you will be able to fly the drone! 
 
 Here is what your drone will look like:
 
