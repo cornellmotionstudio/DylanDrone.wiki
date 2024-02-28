@@ -81,3 +81,12 @@ Completed construction of Dylan #2
 <img src="https://github.com/MotionStudioCornell/DylanDrone/assets/149438163/d90dc3c8-6423-4945-a2ca-4391f85fd114" width=700>
 <br>
 _Completed Dylan 2_
+
+### 2/28
+Updated various BetaFlight parameters to make the flight experience better, such as setting the max throttle threshold to 50%, and adjusting various rates to the ones shown in the screenshot below:
+
+<img width="1470" alt="Screenshot 2024-02-28 at 11 19 27" src="https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/faeee2e8-a9c7-4bef-afd7-51dd53022969">
+
+
+
+
