@@ -83,9 +83,9 @@ Completed construction of Dylan #2
 _Completed Dylan 2_
 
 ### 2/28
-Updated various BetaFlight parameters to make the flight experience better, such as setting the max throttle threshold to 50%, and adjusting various rates to the ones shown in the screenshot below:
+Updated various BetaFlight parameters on **Dylan 1 (with white ducts)** to make the flight experience better, such as setting the max throttle threshold to 50%, and adjusting various rates to the ones shown in the screenshot below:
 
-<img width="1470" alt="Screenshot 2024-02-28 at 11 19 27" src="https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/faeee2e8-a9c7-4bef-afd7-51dd53022969">
+<img width="1470" alt="Screenshot 2024-02-28 at 11 58 52" src="https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/9234f11a-bc06-4225-8282-977ab5f997f7">
 
 ### 3/3
 Looking into how to make drone more stable with two different approaches:
@@ -108,9 +108,3 @@ In terms of flight controllers that support iNav, unfortunately we cannot use th
 https://www.youtube.com/watch?v=0ql20JKrscQ&t=500s
 
 This approach seems more feasible, particularly with smaller drones, possible to be run with an ESP-32 acting an emulator which is sending the signals of motion.
-
-
-
-
-
-
