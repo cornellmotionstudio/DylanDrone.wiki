@@ -87,6 +87,16 @@ Updated various BetaFlight parameters to make the flight experience better, such
 
 <img width="1470" alt="Screenshot 2024-02-28 at 11 19 27" src="https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/faeee2e8-a9c7-4bef-afd7-51dd53022969">
 
+### 3/3
+Looking into how to make drone more stable with an optical flow sensor. For this to work, we need to at least be running iNav or ArduPilot. iNav is easier to use and have lesser hardware specifications while ArduPilot supports features such as live telemetry mapping on the computer out of the box. I think the course of action is to first, pursue iNav, and if this does not work, then pursue the ArduPilot option.
+
+In terms of optical flow sensor modules, I think this is the best one for our indoor flying purposes:
+
+In terms of flight controllers that support iNav, unfortunately we cannot use the default T-Motor ones that we have. Rather, we must use one of the following two options that are in stock and support our 20x20mm mounting pattern for Dylan:
+
+1. H7 Processor (more expensive, but slightly better IMU & processor): https://www.racedayquads.com/products/matek-h743-mini-v3-20x20-flight-controller?keyword=inav%20flight%20controller%2020%20x%2020
+2. F4 Processor (less expensive): https://www.racedayquads.com/products/speedybee-f405-mini-3-6s-20x20-flight-controller?keyword=inav%20flight%20controller%2020%20x%2020
+
 
 
 
