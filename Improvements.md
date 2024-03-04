@@ -1,6 +1,6 @@
 ## 3/3
 
-### Making drone more stable with two different approaches:
+### Making Dylan more stable with two different approaches:
 
 **1. Optical Flow sensor:**
 
