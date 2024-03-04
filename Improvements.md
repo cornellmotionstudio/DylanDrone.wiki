@@ -31,5 +31,6 @@ Additionally investigating the option of adding telemetry to receive information
 
 For this option, we need to have two ELRS transmitters and receivers per Dylan, one operating at 2.4 GHz, that is the control link, and one operating at 900 MHz which is for the telemetry. The 900 MHz telemetry receiver can be connected to a computer where INAV mission planner (the app), or something like this can display data.
 
-
 ![](https://www.expresslrs.org/assets/images/airport-hardware.png)
+
+Look into which modules support this airport functionality and whether to run iNav, ArduPilot, or BetaFlight.
