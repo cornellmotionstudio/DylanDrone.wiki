@@ -30,3 +30,6 @@ This approach seems more feasible, particularly with smaller drones, possible to
 Additionally investigating the option of adding telemetry to receive information from the drone's sensors such as battery, current draw data, and more with [Airport](https://www.expresslrs.org/software/airport/), using a serial link. 
 
 For this option, we need to have two ELRS transmitters and receivers per Dylan, one operating at 2.4 GHz, that is the control link, and one operating at 900 MHz which is for the telemetry. The 900 MHz telemetry receiver can be connected to a computer where INAV mission planner (the app), or something like this can display data.
+
+
+![](https://www.expresslrs.org/assets/images/airport-hardware.png)
