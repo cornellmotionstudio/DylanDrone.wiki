@@ -16,6 +16,8 @@ Here is what your drone will look like:
 
 * [Development](https://github.com/MotionStudioCornell/DylanDrone/wiki/Development) : Log of updates to the development Dylan, with dated entries for each update
 
+* [Improvements](https://github.com/MotionStudioCornell/DylanDrone/wiki/Improvements) : Active list of improvements and potential paths to move forward with Dylan
+
 ### Authors
 
 Lauren Rogers, Nikolai Nekrutenko
