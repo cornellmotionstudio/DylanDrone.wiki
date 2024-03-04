@@ -1,7 +1,8 @@
 ### 3/3
-Looking into how to make drone more stable with two different approaches:
 
-#### 1. Optical Flow sensor: 
+#### Making drone more stable with two different approaches:
+
+**1. Optical Flow sensor:**
 
 For this to work, we need to at least be running iNav or ArduPilot. iNav is easier to use and have lesser hardware specifications while ArduPilot supports features such as live telemetry mapping on the computer out of the box. I think the course of action is to first, pursue iNav, and if this does not work, then pursue the ArduPilot option.
 
@@ -14,7 +15,7 @@ In terms of flight controllers that support iNav, unfortunately we cannot use th
 1. H7 Processor (more expensive, but slightly better IMU & processor): https://www.racedayquads.com/products/matek-h743-mini-v3-20x20-flight-controller?keyword=inav%20flight%20controller%2020%20x%2020
 2. F4 Processor (less expensive): https://www.racedayquads.com/products/speedybee-f405-mini-3-6s-20x20-flight-controller?keyword=inav%20flight%20controller%2020%20x%2020
 
-#### 2. STM emulating a transmitter: 
+**2. STM emulating a transmitter:**
 
 Which sends signals to the drone based on the relative position of the drone over ESP-32 or something like this:
 
@@ -23,6 +24,8 @@ https://www.youtube.com/watch?v=0ql20JKrscQ&t=500s
 This approach seems more feasible, particularly with smaller drones, possible to be run with an ESP-32 acting an emulator which is sending the signals of motion.
 
 ---
+
+#### Incorporating telemetry
 
 Additionally investigating the option of adding telemetry to receive information from the drone's sensors such as battery, current draw data, and more with [Airport](https://www.expresslrs.org/software/airport/), using a serial link. 
 
