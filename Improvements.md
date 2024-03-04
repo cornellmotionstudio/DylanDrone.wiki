@@ -1,6 +1,6 @@
-### 3/3
+## 3/3
 
-#### Making drone more stable with two different approaches:
+### Making drone more stable with two different approaches:
 
 **1. Optical Flow sensor:**
 
@@ -25,7 +25,7 @@ This approach seems more feasible, particularly with smaller drones, possible to
 
 ---
 
-#### Incorporating telemetry
+### Incorporating telemetry
 
 Additionally investigating the option of adding telemetry to receive information from the drone's sensors such as battery, current draw data, and more with [Airport](https://www.expresslrs.org/software/airport/), using a serial link. 
 
