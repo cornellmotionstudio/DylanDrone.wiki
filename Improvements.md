@@ -13,7 +13,7 @@ In terms of optical flow sensor modules, I think this is the best one for our in
 In terms of flight controllers that support iNav, unfortunately we cannot use the default T-Motor ones that we have. Rather, we must use one of the following two options that are in stock and support our 20x20mm mounting pattern for Dylan:
 
 1. H7 Processor (more expensive, but slightly better IMU & processor): https://www.racedayquads.com/products/matek-h743-mini-v3-20x20-flight-controller?keyword=inav%20flight%20controller%2020%20x%2020
-2. F4 Processor (less expensive): https://www.racedayquads.com/products/speedybee-f405-mini-3-6s-20x20-flight-controller?keyword=inav%20flight%20controller%2020%20x%2020
+2. F4 Processor (less expensive): https://www.racedayquads.com/products/matek-f405-minite-20x20-flight-controller?keyword=matek%20flight%20controller
 
 **2. STM emulating a transmitter:**
 
