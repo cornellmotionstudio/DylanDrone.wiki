@@ -12,17 +12,17 @@ Here is what your drone will look like:
 
 ### Assembly
 
-* [Hardware](https://github.com/MotionStudioCornell/DylanDrone/wiki/Hardware) : Description of how to build the drone and a list of all parts
+* [Hardware](https://github.com/MotionStudioCornell/DylanDrone/wiki/Hardware): Description of how to build the drone and a list of all parts
 
-* [Software](https://github.com/MotionStudioCornell/DylanDrone/wiki/Software) : Description of needed software to allow the drone to fly and how to install it on a computer
+* [Software](https://github.com/MotionStudioCornell/DylanDrone/wiki/Software): Description of needed software to allow the drone to fly and how to install it on a computer
 
 ### Other
 
-* [Development](https://github.com/MotionStudioCornell/DylanDrone/wiki/Development) : Log of updates to the development Dylan, with dated entries for each update
+* [Development](https://github.com/MotionStudioCornell/DylanDrone/wiki/Development): Log of updates to the development Dylan, with dated entries for each update
 
-* [Improvements](https://github.com/MotionStudioCornell/DylanDrone/wiki/Improvements) : Active list of improvements and potential paths to move forward with Dylan
+* [Improvements](https://github.com/MotionStudioCornell/DylanDrone/wiki/Improvements): Active list of improvements and potential paths to move forward with Dylan
 
-* [Dylan's BetaFlight Configuration](https://github.com/MotionStudioCornell/DylanDrone/wiki/BetaFlight%E2%80%90Config) : text file directly pasted form entering `diff all` in BetaFlight CLI.
+* [Dylan's BetaFlight Configuration](https://github.com/MotionStudioCornell/DylanDrone/wiki/BetaFlight%E2%80%90Config): text file directly pasted form entering `diff all` in BetaFlight CLI.
 
 ### Interfacing
 
