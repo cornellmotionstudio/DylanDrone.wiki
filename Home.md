@@ -22,6 +22,8 @@ Here is what your drone will look like:
 
 * [Improvements](https://github.com/MotionStudioCornell/DylanDrone/wiki/Improvements) : Active list of improvements and potential paths to move forward with Dylan
 
+* [Dylan's BetaFlight Configuration](https://github.com/MotionStudioCornell/DylanDrone/wiki/BetaFlight%E2%80%90Config) : text file directly pasted form entering `diff all` in BetaFlight CLI.
+
 ### Interfacing
 
 * [Interpreting BetaFlight Logs](https://github.com/MotionStudioCornell/DylanDrone/wiki/BetaFlight-Black-Box-Log-Analysis)
