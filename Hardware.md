@@ -4,13 +4,18 @@
 
 ### Required Tools:
 
-- 2.0mm Hex Driver
 - 1.5mm Hex Driver
+- 2.0mm Hex Driver
+- 2.5mm Hex Driver
 - Soldering Iron
 - ~26 AWG size wire
 
 ### Parts Used:
 
+- Screws:
+  - 16x M2x12
+  - 6x M3x12
+  - 4x M3x16
 - 4x Motors: T-motor Brushless F2203.5 KV3550
 - 1x Battery: 4S
 - 1x Receiver
