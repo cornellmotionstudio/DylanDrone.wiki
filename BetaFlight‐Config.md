@@ -1,6 +1,8 @@
 # Dylan's BetaFlight Configuration
 
 ```
+# 
+
 # diff all
 
 # version
@@ -27,15 +29,19 @@ serial 1 64 115200 57600 0 115200
 
 # aux
 aux 0 0 4 1700 2100 0 0
-aux 1 1 1 1300 1700 0 0
-aux 2 2 1 1700 2100 0 0
+aux 1 1 1 900 2100 0 0
+aux 2 26 3 1700 2100 0 0
 
 # master
+set gyro_lpf1_static_hz = 87
+set gyro_lpf2_static_hz = 175
 set dyn_notch_count = 1
 set dyn_notch_q = 500
 set dyn_notch_min_hz = 150
+set gyro_lpf1_dyn_min_hz = 87
+set gyro_lpf1_dyn_max_hz = 175
 set acc_lpf_hz = 10
-set acc_calibration = 9,-18,9,1
+set acc_calibration = 57,32,-5,1
 set blackbox_sample_rate = 1/2
 set dshot_bidir = ON
 set motor_pwm_protocol = DSHOT600
@@ -54,6 +60,7 @@ set gps_rescue_velocity_p = 80
 set gps_rescue_velocity_i = 20
 set gps_rescue_velocity_d = 15
 set gps_rescue_yaw_p = 40
+set simplified_gyro_filter_multiplier = 35
 set osd_canvas_width = 30
 set osd_canvas_height = 13
 set debug_mode = DUAL_GYRO_SCALED
