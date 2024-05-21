@@ -20,3 +20,6 @@ https://oscarliang.com/blackbox/
 ### Black Box analysis:
 
 With a .csv of the Black Box exported, the following Jupyter notebook can be used for analysis of Black Box logs: https://github.com/MotionStudioCornell/DylanDrone/blob/master/blackbox/BlackBoxAnalysis.ipynb
+
+In the case of the Jupyter Notebook above, the following .csv file was analyzed:
+https://github.com/MotionStudioCornell/DylanDrone/blob/master/blackbox/3D_Printed_Runaway.csv
