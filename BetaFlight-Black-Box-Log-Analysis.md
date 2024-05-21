@@ -1,4 +1,7 @@
-How to analyze BetaFlight logs on Dylan.
+How to analyze BetaFlight Black Box logs on Dylan.
+
+Here is a presentation about the process and results behind analyzing a few Betaflight Black Box logs on Dylan:
+https://cornell.box.com/s/j3ekegidhy0s2wui5ospf09gnyaysccz
 
 Required Software (download the latest version):
 
@@ -23,3 +26,16 @@ With a .csv of the Black Box exported, the following Jupyter notebook can be use
 
 In the case of the Jupyter Notebook above, the following .csv file was analyzed:
 https://github.com/MotionStudioCornell/DylanDrone/blob/master/blackbox/3D_Printed_Runaway.csv
+
+In addition to the `3D_Printed_Runaway.csv`, the following files were also obtained and analyzed in the presentation [linked above](https://cornell.box.com/s/j3ekegidhy0s2wui5ospf09gnyaysccz):
+
+- Flight 1 
+  - Video link: https://www.youtube.com/watch?v=-t90hSe0om0
+  - `.csv` file: https://github.com/MotionStudioCornell/DylanDrone/blob/master/blackbox/Flight1.csv
+- Flight 2
+  - Video link: https://www.youtube.com/watch?v=sp4y3F6Y0v8
+  - `.csv` file: https://github.com/MotionStudioCornell/DylanDrone/blob/master/blackbox/Flight2.csv
+- Flight 3
+  - Video link: https://www.youtube.com/watch?v=JWb70xqdcfU
+  - `.csv` file: https://github.com/MotionStudioCornell/DylanDrone/blob/master/blackbox/Flight3.csv
+
