@@ -24,7 +24,7 @@ Please install the latest version of all of the following software:
 
 I strongly recommend referencing this guide: https://oscarliang.com/flash-edgetx/#How-to-Update-EdgeTX
 
-Step 1: Open [EdgeTX Buddy](https://buddy.edgetx.org/). Keeping the RadioMaster Boxer turned off, plug in the USB-C cable into the top port. 
+Step 1: Open [EdgeTX Buddy](https://buddy.edgetx.org/). Keeping the RadioMaster Boxer turned off, plug the USB-C cable into the top port. 
 
 Step 2: Select the latest firmware version and then under the radio model, select `RadioMaster Boxer`. Press the `Flash via USB` button to start the updating process. 
 
@@ -46,9 +46,11 @@ Step 2: After the build is complete, a finder or file explorer window will pop-u
 
 Step 3: Plug in the battery to the drone, and wait for the lights on the receiver to start blinking rapidly. This should occur after approximately one minute, meaning the receiver is now in WiFi mode. With your computer, connect to the receiver's wifi network called `ExpressLRS RX` with network password `expresslrs`.
 
-Step 4: Once the connection is successful, a webpage will popup. Select the `update` menu and drag the file into the firmware file attach box. Then, press the `Begin Flashing` button. The WiFi will disconnect before the update status reaches 100%, this is normal. 
+Step 4: Once the connection is successful, a webpage will pop up. Select the `update` menu and drag the file into the firmware file attach box. Then, press the `Begin Flashing` button. The WiFi will disconnect before the update status reaches 100%, this is normal. 
 
-Step 5: Unplug the battery and then plug it back in, waiting another minute to connect to the receiver once more. Once connected, verify that the firmware version matches the one that was just flashed on it. If not, repeat Steps 1-4. Under `Binding Phrase`, type in the binding phrase you would like to use. In our case, we used `Dylan1` for Dylan 1 and `Dylan2` for Dylan 2. Press the `Save Changes` button and the receiver will reboot. You can now disconnect power, and the receiver updating and configuration is now complete. 
+Step 5: Unplug the battery and then plug it back in, waiting another minute to connect to the receiver once more. Once connected, verify that the firmware version matches the one that was just flashed on it by connecting to the website again and checking the 'Firmware Rev.' on the homepage. Its number should match the release you selected on ExpressLRS.
+
+If not, repeat Steps 1-4. Under `Binding Phrase`, type in the binding phrase you would like to use. In our case, we used `Dylan1` for Dylan 1 and `Dylan2` for Dylan 2. Press the `Save Changes` button and the receiver will reboot. You can now disconnect power, and the receiver updating and configuration are now complete. 
 
 ### Part 3: Updating the Controller Transmitter ELRS
 
@@ -58,7 +60,7 @@ This is similar to the steps above for the ELRS receiver configuration.
 
 Step 1: Open [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases). Select the latest firmware version under the `Releases` drop-down. Next, under the `Target` section, in the `Device category` drop-down select `RadioMaster 2.4 GHz`, and in `Device`, select `RadioMaster Boxer Internal 2.4GHz TX`. In `Flashing Method`, choose `WIFI`. Under `Flashing Options`, press the `BUILD` button and the building will commence. 
 
-<img width="1373" alt="Screenshot 2023-12-14 at 12 06 41" src="https://github.com/MotionStudioCornell/DylanDrone/assets/24818707/4a424e04-78b0-4ba0-b6e0-183b36dd6775">
+<img width="1373" alt="Screenshot 2023-12-14 at 12 06 41" src="https://github.com/cornellmotionstudio/DylanDrone/blob/master/assets/expresslrsdylan.png?raw=true">
 
 Step 2: After the build is complete, a finder or file explorer window will pop-up with the resulting firmware.bin file. Keep this tab open.
 
