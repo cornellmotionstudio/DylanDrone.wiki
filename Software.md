@@ -36,7 +36,7 @@ I strongly recommend referencing this guide: https://www.expresslrs.org/software
 
 Step 1: Open [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases). Select the latest firmware version under the `Releases` drop-down. Next, under the `Target` section, in the `Device category` drop-down select `Happymodel 2.4 GHz`, and in `Device`, select `HappyModel EP1/EP2 2.4GHz RX`. In `Flashing Method`, choose `WIFI`. Configure `Device options` as shown in the image below. Under `Flashing Options`, press the `BUILD` button and the building will commence. 
 
-<img width="1373" alt="Screenshot 2023-12-14 at 12 06 41" src="https://github.com/cornellmotionstudio/DylanDrone/blob/master/assets/expresslrsdylan.png?raw=true">
+<img width="1373" alt="HappyModel ExpressLRS Configurations" src="https://github.com/cornellmotionstudio/DylanDrone/blob/master/assets/expresslrsdylan.png?raw=true">
 
 Step 2: After the build is complete, a finder or file explorer window will pop-up with the resulting firmware.bin file. Keep this tab open.
 
@@ -58,7 +58,7 @@ This is similar to the steps above for the ELRS receiver configuration.
 
 Step 1: Open [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator/releases). Select the latest firmware version under the `Releases` drop-down. Next, under the `Target` section, in the `Device category` drop-down select `RadioMaster 2.4 GHz`, and in `Device`, select `RadioMaster Pocket Internal 2.4Ghz TX`. In `Flashing Method`, choose `WIFI`. Under `Flashing Options`, press the `BUILD` button and the building will commence. 
 
-<img width="1373" alt="Screenshot 2023-12-14 at 12 06 41" src="https://github.com/cornellmotionstudio/DylanDrone/wiki/Software">
+<img width="1373" alt="Controller Configurations" src="https://github.com/cornellmotionstudio/DylanDrone/blob/master/assets/pocket.png?raw=true">
 
 Step 2: After the build is complete, a finder or file explorer window will pop-up with the resulting firmware.bin file. Keep this tab open.
 
